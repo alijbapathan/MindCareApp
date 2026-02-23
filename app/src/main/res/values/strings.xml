@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MindCare</string>
+    <string name="btn_live_analysis">Live Mood Analysis 🤳</string>
+    <string name="welcome_title">Welcome to MindCare</string>
+    <string name="welcome_subtitle">Your mood and stress tracker</string>
+    <string name="btn_track_mood">Track My Mood 😊</string>
+    <string name="btn_stress_quiz">Stress Assessment 📝</string>
+    <string name="btn_relaxation">Relaxation Zone 🧘</string>
+    <string name="btn_history">Mood History 📊</string>
+    <string name="game_rain_tapper_title">Rain Tapper Soundscape ☔</string>
+    <string name="btn_start_rain_tapper">Start Tapping Game</string>
+
+
+    <!-- Relaxation Screen -->
+
+
+    <!-- Daily Quote -->
+
+
+    <!-- Music Player -->
+    <string name="music_title">Relaxing Music</string>
+    <string name="play_music">Play Music</string>
+    <string name="stop_music">Stop Music</string>
+
+    <!-- Breathing Exercise -->
+    <string name="breathing_instruction">Inhale...</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+
+    <!-- Raindrops Relaxation -->
+    <string name="raindrop_title">Raindrops Relaxation</string>
+    <string name="start_rain">Start Rain</string>
+
+    <string name="mood_title">How are you feeling today?</string>
+    <string name="mood_subtitle">Select your current mood</string>
+    <string name="mood_very_happy">😃</string>
+    <string name="mood_happy">🙂</string>
+    <string name="mood_neutral">😐</string>
+    <string name="mood_sad">😟</string>
+    <string name="mood_very_sad">😭</string>
+    <string name="mood_very_happy_label">Very Happy</string>
+    <string name="mood_happy_label">Happy</string>
+    <string name="mood_neutral_label">Neutral</string>
+    <string name="mood_sad_label">Sad</string>
+    <string name="mood_very_sad_label">Very Sad</string>
+    <string name="btn_save_mood">Save Mood</string>
+    <string name="mood_saved">Mood and context saved!</string>
+
+    <string name="mood_journal_prompt">Optional: What made you feel this way?</string>
+    <string name="mood_journal_hint">Write a short note here...</string>
+    <string name="mood_triggers_prompt">Optional: Select triggers/factors:</string>
+    <string name="trigger_work">Work Stress 💼</string>
+    <string name="trigger_family">Family / Relationship 👨‍👩‍👧</string>
+    <string name="trigger_sleep">Lack of Sleep 😴</string>
+    <string name="trigger_exercise">Exercise / Health 💪</string>
+
+    <string name="quiz_title">Stress Assessment</string>
+    <string name="quiz_subtitle">Answer these questions honestly</string>
+    <string name="quiz_question_1">Do you feel overwhelmed by daily tasks?</string>
+    <string name="quiz_question_2">Have you been having trouble sleeping?</string>
+    <string name="quiz_question_3">Do you feel anxious about the future?</string>
+    <string name="quiz_question_4">Are you easily irritated by small things?</string>
+    <string name="quiz_question_5">Do you feel like you have no control over your life?</string>
+    <string name="btn_yes">Yes</string>
+    <string name="btn_no">No</string>
+    <string name="btn_get_results">Get Results</string>
+    <string name="quiz_result_title">Your Stress Level</string>
+    <string name="stress_low">Low Stress 🌟</string>
+    <string name="stress_moderate">Moderate Stress ⚠️</string>
+    <string name="stress_high">High Stress 🚨</string>
+    <string name="advice_low">Great! You\'re managing stress well. Keep up the good work!</string>
+    <string name="advice_moderate">Consider taking regular breaks and practicing relaxation techniques.</string>
+    <string name="advice_high">It\'s important to prioritize self-care. Consider speaking with a professional.</string>
+    <string name="btn_retake_quiz">Retake Quiz</string>
+
+    <string name="relaxation_title">Relaxation Zone</string>
+    <string name="relaxation_subtitle">Take a moment to breathe and relax</string>
+    <string name="quote_title">Daily Inspiration</string>
+    <string name="breathing_title">Breathing Exercise</string>
+    <string name="btn_start_breathing">Start Breathing Exercise</string>
+    <string name="btn_stop_breathing">Stop Exercise</string>
+    <string name="btn_play_music">🎵 Play Relaxing Music</string>
+    <string name="btn_stop_music">⏹️ Stop Music</string>
+    <string name="breathing_inhale">Inhale...</string>
+    <string name="breathing_exhale">Exhale...</string>
+    <string name="breathing_prepare">Get ready...</string>
+
+    <string name="history_title">Mood History</string>
+    <string name="history_subtitle">Your recent mood entries</string>
+    <string name="no_history">No mood entries yet. Start tracking your mood!</string>
+    <string name="date_format">MMM dd, yyyy</string>
+
+    <string name="btn_back">Back</string>
+    <string name="btn_home">Home</string>
+    <string name="loading">Loading...</string>
+    <string name="error_general">Something went wrong. Please try again.</string>
+</resources>

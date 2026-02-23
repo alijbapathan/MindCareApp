@@ -1,0 +1,37 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+
+    <style name="Base.Theme.MindCare" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Yaha tu apne colors customize kar -->
+
+        <item name="colorPrimary">@color/primary_green</item>
+
+        <item name="colorPrimaryContainer">@color/primary_green_dark</item>
+
+        <item name="colorSecondary">@color/secondary_blue</item>
+
+        <item name="colorSecondaryContainer">@color/secondary_blue_dark</item>
+
+        <item name="android:colorBackground">@color/background_light</item>
+
+        <item name="colorSurface">@color/background_white</item>
+
+        <item name="colorOnPrimary">@color/text_primary</item>
+
+        <item name="colorOnSecondary">@color/text_primary</item>
+
+        <item name="colorOnBackground">@color/text_primary</item>
+
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        <item name="android:statusBarColor">@color/primary_green</item>
+
+    </style>
+
+
+
+    <style name="Theme.MindCare" parent="Base.Theme.MindCare" />
+
+</resources>

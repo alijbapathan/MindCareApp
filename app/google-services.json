@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1038284188057",
+    "project_id": "mindcareapp2025",
+    "storage_bucket": "mindcareapp2025.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1038284188057:android:456d7833c570af07224b08",
+        "android_client_info": {
+          "package_name": "com.mindcare.moodtracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2qjg6TV2sa3crU7GKg0Z6HrLUnLq7If8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

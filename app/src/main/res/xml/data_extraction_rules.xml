@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Data is backed up by default -->
+    </cloud-backup>
+    <device-transfer>
+        <!-- Data is transferred by default -->
+    </device-transfer>
+</data-extraction-rules>

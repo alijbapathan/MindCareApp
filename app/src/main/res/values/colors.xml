@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <!-- Primary pastel green colors -->
+
+    <color name="primary_green">#A8E6CF</color>
+
+    <color name="primary_green_dark">#88D8A3</color>
+
+    <color name="primary_green_light">#C8F7C5</color>
+
+
+
+    <!-- Secondary pastel blue colors -->
+
+    <color name="secondary_blue">#A8D8EA</color>
+
+    <color name="secondary_blue_dark">#7FB3D3</color>
+
+    <color name="secondary_blue_light">#D4EFFF</color>
+
+
+
+    <!-- Accent colors -->
+
+    <color name="accent_coral">#FFB7B2</color>
+
+    <color name="accent_yellow">#FFEAA7</color>
+
+    <color name="accent_purple">#DDA0DD</color>
+
+
+
+    <!-- Background colors -->
+
+    <color name="raindrop_bg_light">#A8D8EA</color> <!-- light blue -->
+
+    <color name="raindrop_bg_dark">#7FB3D3</color> <!-- darker blue -->
+
+    <color name="background_light">#FAFAFA</color>
+
+    <color name="background_white">#FFFFFF</color>
+
+    <color name="card_background">#F8F9FA</color>
+
+
+
+    <!-- Text colors -->
+
+    <color name="text_primary">#333333</color>
+
+    <color name="text_secondary">#666666</color>
+
+    <color name="text_hint">#999999</color>
+
+
+
+    <!-- Mood colors -->
+
+    <color name="mood_happy">#81C784</color>
+
+    <color name="mood_good">#AED581</color>
+
+    <color name="mood_neutral">#FFB74D</color>
+
+    <color name="mood_sad">#F06292</color>
+
+    <color name="mood_very_sad">#E57373</color>
+
+
+
+    <!-- System colors -->
+
+    <color name="success">#4CAF50</color>
+
+    <color name="warning">#FF9800</color>
+
+    <color name="error">#F44336</color>
+
+
+
+    <!-- Transparent colors -->
+
+    <color name="transparent">#00000000</color>
+
+    <color name="semi_transparent">#80000000</color>
+
+</resources>
